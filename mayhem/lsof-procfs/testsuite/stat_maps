@@ -1,0 +1,48 @@
+%%PID/stat
+$P (python3) R 1 1 1 0 -1 4194560 1157 0 0 0 1 0 0 0 20 0 1 0 483584 16379904 2532 18446744073709551615 4325376 7599353 140733007959472 0 0 0 0 16781312 2 0 0 0 17 5 0 0 0 0 0 10436024 11028232 636968960 140733007965749 140733007965779 140733007965779 140733007966183 0
+%%PID/maps
+00400000-00420000 r--p 00000000 00:11e 1059377                           /usr/bin/python3.13
+00420000-00740000 r-xp 00020000 00:11e 1059377                           /usr/bin/python3.13
+00740000-009f3000 r--p 00340000 00:11e 1059377                           /usr/bin/python3.13
+009f3000-009f4000 r--p 005f2000 00:11e 1059377                           /usr/bin/python3.13
+009f4000-00a85000 rw-p 005f3000 00:11e 1059377                           /usr/bin/python3.13
+00a85000-00af9000 rw-p 00000000 00:00 0 
+25f76000-260bb000 rw-p 00000000 00:00 0                                  [heap]
+7b0c877d8000-7b0c87b3e000 rw-p 00000000 00:00 0 
+7b0c87b3e000-7b0c87b45000 r--s 00000000 00:11e 1067788                   /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7b0c87b45000-7b0c87b9f000 r--p 00000000 00:11e 1065111                   /usr/lib/locale/C.utf8/LC_CTYPE
+7b0c87b9f000-7b0c87ba4000 rw-p 00000000 00:00 0 
+7b0c87ba4000-7b0c87bcc000 r--p 00000000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87bcc000-7b0c87d2f000 r-xp 00028000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d2f000-7b0c87d85000 r--p 0018b000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d85000-7b0c87d89000 r--p 001e0000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d89000-7b0c87d8b000 rw-p 001e4000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d8b000-7b0c87d98000 rw-p 00000000 00:00 0 
+7b0c87d98000-7b0c87d9c000 r--p 00000000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87d9c000-7b0c87dba000 r-xp 00004000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dba000-7b0c87dc3000 r--p 00022000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc3000-7b0c87dc5000 r--p 0002b000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc5000-7b0c87dc6000 rw-p 0002d000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc6000-7b0c87dc9000 r--p 00000000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87dc9000-7b0c87ddd000 r-xp 00003000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87ddd000-7b0c87de4000 r--p 00017000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de4000-7b0c87de5000 r--p 0001d000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de5000-7b0c87de6000 rw-p 0001e000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de6000-7b0c87df7000 r--p 00000000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87df7000-7b0c87e74000 r-xp 00011000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87e74000-7b0c87ed4000 r--p 0008e000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed4000-7b0c87ed5000 r--p 000ed000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed5000-7b0c87ed6000 rw-p 000ee000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed8000-7b0c87ed9000 rw-p 00000000 00:00 0 
+7b0c87ed9000-7b0c87eda000 rw-p 00000000 00:00 0 
+7b0c87eda000-7b0c87edc000 rw-p 00000000 00:00 0 
+7b0c87edc000-7b0c87ee0000 r--p 00000000 00:00 0                          [vvar]
+7b0c87ee0000-7b0c87ee2000 r-xp 00000000 00:00 0                          [vdso]
+7b0c87ee2000-7b0c87ee3000 r--p 00000000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87ee3000-7b0c87f0b000 r-xp 00001000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f0b000-7b0c87f16000 r--p 00029000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f16000-7b0c87f18000 r--p 00034000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f18000-7b0c87f19000 rw-p 00036000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f19000-7b0c87f1a000 rw-p 00000000 00:00 0 
+7ffef4f0a000-7ffef4f2b000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

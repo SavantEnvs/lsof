@@ -1,0 +1,4 @@
+-i
+TCP:1-1024
+-s
+TCP:LISTEN

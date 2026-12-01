@@ -1,0 +1,5 @@
+# Out-of-tree build directories written by mayhem/build.sh (removed by `git clean -ffdX`).
+/build-test/
+/build-libfuzz/
+/build-cli/
+/build-lsan_off.o

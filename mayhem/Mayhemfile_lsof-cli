@@ -1,0 +1,15 @@
+project: savantenvs/lsof
+target: lsof-cli
+
+# The real lsof CLI (src/main.c main() -> lsof_main) with its argument vector read from the input
+# file, split on NUL/newline (mayhem/harnesses/lsof_cli_main.c). A raw file-input target built with
+# ASan+UBSan (no AFL instrumentation: Mayhem collects coverage itself). One run per process because
+# lsof keeps global state and exit()s. Reaches the option parsers in src/arg.c (-s proto:state,
+# -c /regex/, -i address, -d, -p, -g, -u, -F, -T, +c, names) and the lib/ selection code.
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lsof-cli/testsuite
+
+cmds:
+  - cmd: /mayhem/lsof-cli @@
+    timeout: 10
