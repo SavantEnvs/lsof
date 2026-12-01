@@ -1,0 +1,14 @@
+%%PID/stat
+$P (python3) R 1 1 1 0 -1 4194560 1157 0 0 0 1 0 0 0 20 0 1 0 483584 16379904 2532 18446744073709551615 4325376 7599353 140733007959472 0 0 0 0 16781312 2 0 0 0 17 5 0 0 0 0 0 10436024 11028232 636968960 140733007965749 140733007965779 140733007965779 140733007966183 0
+%%net/tcp
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+   0: 0100007F:C029 00000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 $1 1 0000000000000000 100 0 0 10 0                    
+%%net/udp
+   sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops            
+ 5939: 0100007F:DB7B 00000000:0000 07 00000000:00000000 00:00000000 00000000  2000        0 $2 2 0000000000000000 0        
+%%net/tcp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+   0: 00000000000000000000000001000000:B153 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 $3 1 0000000000000000 100 0 0 10 0
+%%net/udp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops
+25167: 00000000000000000000000001000000:A697 00000000000000000000000000000000:0000 07 00000000:00000000 00:00000000 00000000  2000        0 $4 2 0000000000000000 0

@@ -1,0 +1,14 @@
+project: savantenvs/lsof
+target: lsof-procfs
+
+# liblsof's /proc text parsers (lib/dialects/linux/dproc.c <pid>/stat, maps, fdinfo; dsock.c net/tcp,
+# udp, unix, netlink, raw, ...; dmnt.c mounts; dnode.c locks) with every /proc file lsof reads served
+# from the input file (mayhem/harnesses/lsof_procfs_main.c), then lsof_gather() on this process.
+# A raw file-input target built with ASan+UBSan; one input per process (liblsof keeps static state).
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lsof-procfs/testsuite
+
+cmds:
+  - cmd: /mayhem/lsof-procfs @@
+    timeout: 10

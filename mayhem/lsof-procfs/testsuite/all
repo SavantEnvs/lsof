@@ -1,0 +1,159 @@
+%%PID/stat
+$P (python3) R 1 1 1 0 -1 4194560 1157 0 0 0 1 0 0 0 20 0 1 0 483584 16379904 2532 18446744073709551615 4325376 7599353 140733007959472 0 0 0 0 16781312 2 0 0 0 17 5 0 0 0 0 0 10436024 11028232 636968960 140733007965749 140733007965779 140733007965779 140733007966183 0
+%%PID/maps
+00400000-00420000 r--p 00000000 00:11e 1059377                           /usr/bin/python3.13
+00420000-00740000 r-xp 00020000 00:11e 1059377                           /usr/bin/python3.13
+00740000-009f3000 r--p 00340000 00:11e 1059377                           /usr/bin/python3.13
+009f3000-009f4000 r--p 005f2000 00:11e 1059377                           /usr/bin/python3.13
+009f4000-00a85000 rw-p 005f3000 00:11e 1059377                           /usr/bin/python3.13
+00a85000-00af9000 rw-p 00000000 00:00 0 
+25f76000-260bb000 rw-p 00000000 00:00 0                                  [heap]
+7b0c877d8000-7b0c87b3e000 rw-p 00000000 00:00 0 
+7b0c87b3e000-7b0c87b45000 r--s 00000000 00:11e 1067788                   /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7b0c87b45000-7b0c87b9f000 r--p 00000000 00:11e 1065111                   /usr/lib/locale/C.utf8/LC_CTYPE
+7b0c87b9f000-7b0c87ba4000 rw-p 00000000 00:00 0 
+7b0c87ba4000-7b0c87bcc000 r--p 00000000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87bcc000-7b0c87d2f000 r-xp 00028000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d2f000-7b0c87d85000 r--p 0018b000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d85000-7b0c87d89000 r--p 001e0000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d89000-7b0c87d8b000 rw-p 001e4000 00:11e 1067994                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7b0c87d8b000-7b0c87d98000 rw-p 00000000 00:00 0 
+7b0c87d98000-7b0c87d9c000 r--p 00000000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87d9c000-7b0c87dba000 r-xp 00004000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dba000-7b0c87dc3000 r--p 00022000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc3000-7b0c87dc5000 r--p 0002b000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc5000-7b0c87dc6000 rw-p 0002d000 00:11e 1068030                   /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+7b0c87dc6000-7b0c87dc9000 r--p 00000000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87dc9000-7b0c87ddd000 r-xp 00003000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87ddd000-7b0c87de4000 r--p 00017000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de4000-7b0c87de5000 r--p 0001d000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de5000-7b0c87de6000 rw-p 0001e000 00:11e 1053979                   /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7b0c87de6000-7b0c87df7000 r--p 00000000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87df7000-7b0c87e74000 r-xp 00011000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87e74000-7b0c87ed4000 r--p 0008e000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed4000-7b0c87ed5000 r--p 000ed000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed5000-7b0c87ed6000 rw-p 000ee000 00:11e 1068106                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7b0c87ed8000-7b0c87ed9000 rw-p 00000000 00:00 0 
+7b0c87ed9000-7b0c87eda000 rw-p 00000000 00:00 0 
+7b0c87eda000-7b0c87edc000 rw-p 00000000 00:00 0 
+7b0c87edc000-7b0c87ee0000 r--p 00000000 00:00 0                          [vvar]
+7b0c87ee0000-7b0c87ee2000 r-xp 00000000 00:00 0                          [vdso]
+7b0c87ee2000-7b0c87ee3000 r--p 00000000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87ee3000-7b0c87f0b000 r-xp 00001000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f0b000-7b0c87f16000 r--p 00029000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f16000-7b0c87f18000 r--p 00034000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f18000-7b0c87f19000 rw-p 00036000 00:11e 1067816                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7b0c87f19000-7b0c87f1a000 rw-p 00000000 00:00 0 
+7ffef4f0a000-7ffef4f2b000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
+%%PID/fdinfo/100
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578813
+scm_fds: 0
+%%PID/fdinfo/101
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578816
+%%PID/fdinfo/102
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578817
+%%PID/fdinfo/103
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578818
+%%PID/fdinfo/104
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578819
+%%PID/fdinfo/105
+pos:	0
+flags:	02000002
+mnt_id:	10
+ino:	578820
+%%net/tcp
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+   0: 0100007F:C029 00000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 $1 1 0000000000000000 100 0 0 10 0                    
+%%net/tcp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+   0: 00000000000000000000000001000000:B153 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 $3 1 0000000000000000 100 0 0 10 0
+%%net/udp
+   sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops            
+ 5939: 0100007F:DB7B 00000000:0000 07 00000000:00000000 00:00000000 00000000  2000        0 $2 2 0000000000000000 0        
+%%net/udp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops
+25167: 00000000000000000000000001000000:A697 00000000000000000000000000000000:0000 07 00000000:00000000 00:00000000 00000000  2000        0 $4 2 0000000000000000 0
+%%net/udplite
+   sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops            
+%%net/udplite6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops
+%%net/raw
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops
+%%net/raw6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops
+%%net/unix
+Num       RefCount Protocol Flags    Type St Inode Path
+0000000000000000: 00000002 00000000 00010000 0001 01 $0 /tmp/seed.sock
+0000000000000000: 00000003 00000000 00000000 0001 03 578814
+0000000000000000: 00000003 00000000 00000000 0001 03 $0
+%%net/netlink
+sk               Eth Pid        Groups   Rmem     Wmem     Dump  Locks    Drops    Inode
+0000000000000000 0   0          00000000 0        0        0     2        0        573050  
+0000000000000000 0   224        00000000 0        0        0     2        0        580800  
+0000000000000000 4   0          00000000 0        0        0     2        0        573056  
+0000000000000000 6   0          00000000 0        0        0     2        0        573058  
+0000000000000000 9   0          00000000 0        0        0     2        0        573052  
+0000000000000000 10  0          00000000 0        0        0     2        0        573054  
+0000000000000000 12  0          00000000 0        0        0     2        0        573057  
+0000000000000000 15  0          00000000 0        0        0     2        0        573053  
+0000000000000000 16  0          00000000 0        0        0     2        0        573051  
+%%net/packet
+sk               RefCnt Type Proto  Iface R Rmem   User   Inode
+0000000000000000 2      2    0000   0     0 0      0      575892
+%%net/icmp
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops             
+%%net/sockstat
+sockets: used 10
+TCP: inuse 1 orphan 0 tw 0 alloc 117 mem 158
+UDP: inuse 1 mem 0
+UDPLITE: inuse 0
+RAW: inuse 0
+FRAG: inuse 0 memory 0
+%%net/sockstat6
+TCP6: inuse 1
+UDP6: inuse 1
+UDPLITE6: inuse 0
+RAW6: inuse 0
+FRAG6: inuse 0 memory 0
+%%mounts
+overlay / overlay rw,relatime,lowerdir=/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/61/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/60/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/59/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/58/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/57/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/29/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/11/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/10/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/9/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/8/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/7/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/6/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/5/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/4/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/3/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/2/fs:/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/1/fs,upperdir=/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/62/fs,workdir=/var/lib/docker/containerd/daemon/io.containerd.snapshotter.v1.overlayfs/snapshots/62/work 0 0
+proc /proc proc rw,nosuid,nodev,noexec,relatime 0 0
+tmpfs /dev tmpfs rw,nosuid,size=65536k,mode=755 0 0
+devpts /dev/pts devpts rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666 0 0
+sysfs /sys sysfs ro,nosuid,nodev,noexec,relatime 0 0
+cgroup /sys/fs/cgroup cgroup2 ro,nosuid,nodev,noexec,relatime 0 0
+mqueue /dev/mqueue mqueue rw,nosuid,nodev,noexec,relatime 0 0
+shm /dev/shm tmpfs rw,nosuid,nodev,noexec,relatime,size=65536k 0 0
+/dev/sda1 /etc/hostname ext4 rw,relatime,commit=30 0 0
+/dev/sda1 /etc/hosts ext4 rw,relatime,commit=30 0 0
+/dev/sda1 /etc/resolv.conf ext4 rw,relatime,commit=30 0 0
+proc /proc/bus proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/fs proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/irq proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/sys proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/sysrq-trigger proc ro,nosuid,nodev,noexec,relatime 0 0
+tmpfs /proc/acpi tmpfs ro,relatime,size=4k,nr_inodes=1 0 0
+tmpfs /proc/interrupts tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /proc/kcore tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /proc/keys tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /proc/scsi tmpfs ro,relatime,size=4k,nr_inodes=1 0 0
+tmpfs /proc/timer_list tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /sys/firmware tmpfs ro,relatime,size=4k,nr_inodes=1 0 0
+%%locks
+26: POSIX  ADVISORY  WRITE $P 00:11e:1569376 0 EOF

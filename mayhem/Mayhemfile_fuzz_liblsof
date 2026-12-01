@@ -1,0 +1,14 @@
+project: savantenvs/lsof
+target: fuzz_liblsof
+
+# libFuzzer harness on liblsof's public selection API (include/lsof.h):
+# select_process / select_process_regex / select_login / select_uid / select_pid / select_pgid,
+# then freeze + gather of this process. Harness: mayhem/harnesses/fuzz_liblsof.c
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_liblsof/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_liblsof
+    libfuzzer: true
+    timeout: 5
